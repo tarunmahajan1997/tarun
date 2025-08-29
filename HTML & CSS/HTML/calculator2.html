@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+</head>
+<body>
+
+<h2>Calculator</h2>
+
+<form id="calculatorForm">
+  <label for="num1">Enter First Number:</label><br>
+  <input type="text" id="num1" name="num1" ><br><br>
+  <label for="num2">Enter Second Number:</label><br>
+  <input type="text" id="num2" name="num2"><br><br>
+  
+  <button type="button" onclick="add()">Add</button><br>
+  <button type="button" onclick="subtract()">Subtract</button><br>
+  <button type="button" onclick="multiply()">Multiply</button><br>
+  <button type="button" onclick="divide()">Divide</button><br><br>
+  
+  <label for="result">Result:</label><br>
+  <input type="text" id="result" name="result">
+</form>
+
+<script>
+function isNumeric(value) {
+  return /^-?\d*.\d+$/.test(value);
+}
+
+function add() {
+  var num1 = document.getElementById("num1").value;
+  var num2 = document.getElementById("num2").value;
+  if (!isNumeric(num1) || !isNumeric(num2)) {
+    alert("Please enter numbers only.");
+    return;
+}
+  var result = parseFloat(num1) + parseFloat(num2);
+  document.getElementById("result").value = result;
+}
+
+function subtract() {
+  var num1 = document.getElementById("num1").value;
+  var num2 = document.getElementById("num2").value;
+  if (!isNumeric(num1) || !isNumeric(num2)) {
+    alert("Please enter numbers only.");
+    return;
+  }
+  var result = parseFloat(num1) - parseFloat(num2);
+  document.getElementById("result").value = result;
+}
+
+function multiply() {
+  var num1 = document.getElementById("num1").value;
+  var num2 = document.getElementById("num2").value;
+  if (!isNumeric(num1) || !isNumeric(num2)) {
+    alert("Please enter numbers only.");
+    return;
+  }
+  var result = parseFloat(num1) * parseFloat(num2);
+  document.getElementById("result").value =  result;
+}
+
+function divide() {
+  var num1 = document.getElementById("num1").value;
+  var num2 = document.getElementById("num2").value;
+  if (!isNumeric(num1) || !isNumeric(num2)) {
+    alert("Please enter numbers only.");
+    return;
+  }
+  if (parseFloat(num2) == 0) {
+    alert("Cannot divide by zero!");
+    return;
+  }
+  var result = parseFloat(num1) / parseFloat(num2);
+  document.getElementById("result").value = result;
+}
+</script>
+
+</body>
+</html>

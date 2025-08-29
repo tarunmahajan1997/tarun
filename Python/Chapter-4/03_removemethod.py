@@ -1,0 +1,7 @@
+friends= ["Apple","Orange",5,345.06, False,"Akash", "Rohan"]
+
+print(friends)
+
+friends.remove("Rohan")
+
+print(friends)

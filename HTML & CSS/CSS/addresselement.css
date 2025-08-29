@@ -1,0 +1,39 @@
+p {background-color: brown;}
+address {text-align: right;
+    background-color: blueviolet;}
+
+#bg{
+    background-color: rgb(79, 42, 165);
+}
+ 
+#bg1{
+    background-color: rgb(165, 126, 42);
+
+
+}
+#bg3{
+    background-color: rgb(42, 165, 128);
+    border: 500px; 
+    text-align: center;
+
+
+}
+#bg2 {
+    background-color: aquamarine;
+    border: 400px;
+    text-align:center;
+
+
+
+}
+#bg4{
+    background-color: rgb(69, 42, 165);
+}
+h1{color: aquamarine;}
+h2{color: rgb(127, 255, 191);}
+button{
+    background-color: rgb(69, 42, 165);
+    margin-left: 1000px;
+    
+
+}

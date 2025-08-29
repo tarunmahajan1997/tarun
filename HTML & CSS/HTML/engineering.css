@@ -1,0 +1,171 @@
+
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+/* Header */
+header {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Exams & Institutes Sections */
+section {
+  padding: 20px;
+}
+
+section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+section h4 {
+  margin-top: 20px;
+}
+
+img {
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+/* Slideshow Styles */
+.slideshow-container {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+}
+/* ... 
+.mySlides {
+  display: none;
+}
+
+.mySlides img {
+  width: 100%;
+  border-radius: 10px;
+}*/
+
+.mySlides {
+  display: none;
+}
+
+.active {
+  background-color: #717171;
+}
+
+
+.text {
+  color: #000;
+  font-size: 18px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.numbertext {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  color: #333;
+  font-size: 14px;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position:centre;
+  top: 50%;
+  width: 200px;;
+  padding: 16px;
+  margin-top: -22px;
+  color: #ec0c0c;
+  font-weight: bold;
+  font-size: 18px;
+  background-color: rgba(0, 0, 0, 0.5);
+  user-select: none;
+  border-radius: 0 3px 3px 0;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Dots */
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 4px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Footer */
+footer {
+  background-color: #f1f1f1;
+  padding: 20px 0;
+}
+
+footer ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+footer ul li {
+  margin-bottom: 8px;
+}
+
+/* Dark Mode Styles */
+.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+.dark-mode header,
+.dark-mode footer,
+.dark-mode .navbar,
+.dark-mode .nav,
+.dark-mode .btn {
+  background-color: hsl(0, 83%, 49%) !important;
+  color: #f0f0f0 !important;
+}
+
+.dark-mode a {
+  color: #90caf9;
+}
+
+.dark-mode .btn-outline-dark {
+  border-color: #bbb;
+  color: #eee;
+}
+
+.dark-mode .btn-outline-dark:hover {
+  background-color: #333;
+}
+
+.dark-mode .dot {
+  background-color: #666;
+}
+
+.dark-mode .active {
+  background-color: #2196f3;
+}

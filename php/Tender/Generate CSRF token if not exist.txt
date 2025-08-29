@@ -1,0 +1,30 @@
+// Generate CSRF token if not exist
+session_start();
+if (empty($_SESSION['csrf_token'])) {
+	$_SESSION['csrf_token'] = bin2hex(random_bytes(35));
+}
+
+
+
+
+// get post CSRF token
+$token = filter_input(INPUT_POST, 'csrf_token', FILTER_SANITIZE_STRING);
+
+
+
+// Validation of CSRF token
+else if(!$token || $token !== $_SESSION['csrf_token'])
+	{
+		$msg="<img src='images/error.png'/>&nbsp;<span style='color:red; font-weight:bold; font-size:15px;'>CSRF Token Validation Failed</span>";
+	}
+
+
+
+// Re-generate CSRF token after successfull post request
+$_SESSION['csrf_token'] = bin2hex(random_bytes(35));
+
+
+
+
+// Insert CSRF token in form
+<input type="hidden" name="csrf_token" id="csrf_token" value="<?php echo $_SESSION['csrf_token'] ?? '' ?>">

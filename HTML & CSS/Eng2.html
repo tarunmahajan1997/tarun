@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Resources</title>
+ 
+  <!-- CSS -->
+  <link rel="stylesheet" href="./engineering.css" />
+
+  <!-- Bootstrap CSS -->
+  <!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+/* Hover to open dropdown */
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; /* Aligns with parent */
+}
+</style>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand" href="#">My Website</a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        Learning Dropdown
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="learningDropdown" role="button">
+            Learning
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="learningDropdown">
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.coursera.org/', '_blank')">QUORA</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://epaper.navbharattimes.com/', '_blank')">NBT</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.bhaskar.com/', '_blank')">DAINIK BHASKAR</button></li>
+          </ul>
+        </li>
+
+        Careers Dropdown
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="careersDropdown" role="button">
+            Careers
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="careersDropdown">
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://tcilitchandigarh.com/', '_blank')">TCIL-IT</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.cdac.in/index.aspx', '_blank')">C-DAC</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://bel-india.in/', '_blank')">BEL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.bhel.com/', '_blank')">BHEL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.nielit.gov.in/', '_blank')">NIELIT</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.nic.in/', '_blank')">NIC</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://bsnl.co.in/', '_blank')">BSNL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.isro.gov.in/', '_blank')">ISRO</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.jio.com/', '_blank')">JIO</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.airtel.in/', '_blank')">AIRTEL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://prasarbharati.gov.in/', '_blank')">PRASAR BHARTI</button></li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>-->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+/* Hover to open dropdown with fade animation */
+.nav-item.dropdown .dropdown-menu {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    margin-top: 0;
+}
+</style>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand" href="#">My Website</a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <!-- Learning Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#">Learning</a>
+          <ul class="dropdown-menu">
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.coursera.org/', '_blank')">QUORA</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://epaper.navbharattimes.com/', '_blank')">NBT</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.bhaskar.com/', '_blank')">DAINIK BHASKAR</button></li>
+          </ul>
+        </li>
+
+        <!-- Careers Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#">Careers</a>
+          <ul class="dropdown-menu">
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://tcilitchandigarh.com/', '_blank')">TCIL-IT</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.cdac.in/index.aspx', '_blank')">C-DAC</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://bel-india.in/', '_blank')">BEL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.bhel.com/', '_blank')">BHEL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.nielit.gov.in/', '_blank')">NIELIT</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.nic.in/', '_blank')">NIC</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://bsnl.co.in/', '_blank')">BSNL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.isro.gov.in/', '_blank')">ISRO</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.jio.com/', '_blank')">JIO</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://www.airtel.in/', '_blank')">AIRTEL</button></li>
+            <li><button class="dropdown-item btn btn-success mt-2" onclick="window.open('https://prasarbharati.gov.in/', '_blank')">PRASAR BHARTI</button></li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <!-- Main Content -->
+  <main id="main-content" class="container mt-5">
+    <h2>Engineering</h2>
+    <p>Welcome to the Engineering resources page. Here you will find Careers, Resources, Exams & Institutes.</p>
+  </main>
+
+  <!-- Exams Section -->
+  <section class="container mt-4">
+    <h2>Exams</h2>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Joint_Entrance_Examination_%E2%80%93_Main">AIEEE(JEE Mains)</a></li>
+      <li><a href="https://jeeadv.ac.in/">IIT JEE(JEE Advanced)</a></li>
+    </ul>
+  </section>
+
+  <!-- Institutes Section -->
+  <section class="container mt-4">
+    <h2>Institutes</h2>
+    <h4><a href="https://en.wikipedia.org/wiki/National_Institutes_of_Technology_(India)">1. NIT - National Institute of Technology</a></h4>
+    <a href="https://www.wikipedia.org/">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJAbjVus4hqoDGUy3C6IETQjZqnfu0zrR7lfQiuE0TPQ&s" alt="NIT Logo" style="width:150px; height:150px;">
+    </a>
+    <h4><a href="https://www.iitsystem.ac.in/">2. IIT - Indian Institute of Technology</a></h4>
+    <a href="https://en.wikipedia.org/wiki/Indian_Institutes_of_Technology">
+      <img src="https://www.iitm.ac.in/themes/custom/iitm/assets/images/footer-logo.png" alt="IIT Logo" style="width:200px; height:150px;">
+    </a>
+    <h4><a href="https://en.wikipedia.org/wiki/Indian_Institutes_of_Information_Technology">3. IIIT - Indian Institute of Information Technology</a></h4>
+    <a href="https://www.iiitd.ac.in/">
+      <img src="https://images.shiksha.com/mediadata/images/1601193105phpWhNd5m.png" alt="IIIT Logo" style="width:130px; height:130px;">
+    </a>
+  </section>
+
+  <!-- Secondary Nav Links -->
+  <nav class="nav justify-content-center bg-light py-2"> 
+    <a class="nav-link" href="https://online.hrtchp.com/">Ist link</a>
+    <a class="nav-link" href="https://www.nielit.gov.in/">Link</a>
+    <a class="nav-link disabled">2nd link</a>
+  </nav> 
+
+  <!-- Quick Links Footer -->
+  <footer class="text-center mt-5 p-3 bg-light">
+    <h4>Quick Links</h4>
+    <ul class="list-unstyled">
+      <li><a href="https://en.wikipedia.org/wiki/Copyright_law_of_India">Help</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Copyright_law_of_India">Website Policies</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Copyright_law_of_India">Copyright Policy</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Privacy_policy">Privacy Policy</a></li>
+      <li><a href="https://ihmgoa.gov.in/display/view/hyperlink-policy/79">Hyperlink Policy</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Terms_of_service">Terms and Conditions</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Feedback">Feedback</a></li>
+      <li><a href="https://about.google/company-info/contact-google/">Reach Us</a></li>
+    </ul>
+  </footer>
+
+  <!-- Slideshow Section -->
+  <section class="container mt-4">
+    <div id="slideshow" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://diccdnmedia.digitalindiacorporation.in/wp-content/themes/tanda/assets/images/mshlogo.png" class="d-block w-5" alt="Slide 1">
+        </div>
+        <div class="carousel-item">
+          <img src="https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2023/06/my-gov-logo.png" class="d-block w-5" alt="Slide 2">
+        </div>
+        <div class="carousel-item">
+          <img src="https://dicmedia.digitalindiacorporation.in/toplogo-4.png" class="d-block w-5" alt="Slide 3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#slideshow" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#slideshow" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Dark Mode Toggle -->
+  <div class="text-end p-3">
+    <button id="darkModeToggle" class="btn btn-secondary">Dark Mode</button>
+  </div>
+
+  <!-- Visitor Counter -->
+  <div id="visitorCounter">
+    <p>Visits: <span id="count">0</span></p>
+    <button onclick="incrementCounter()">Increment</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center mt-5 p-3 bg-light">
+    &copy; 2025 Engineering Resources. All rights reserved.
+  </footer>
+
+  <!-- External JS -->
+  <script src="./engineering.js"></script>
+  <!-- Bootstrap JS Bundle (for dropdown) -->
+  
+  <script>
+    // Dark Mode Toggle
+    document.getElementById("darkModeToggle").addEventListener("click", () => {
+      document.body.classList.toggle("bg-dark");
+      document.body.classList.toggle("text-white");
+    });
+
+    // Visitor Counter
+    let count = 0;
+    function incrementCounter() {
+      count++;
+      document.getElementById("count").innerText = count;
+    }
+  </script>
+</body>
+</html>
+

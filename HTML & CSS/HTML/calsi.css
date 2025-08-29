@@ -1,0 +1,106 @@
+h1{color: #ea4c4c ;
+text-align: center;
+}
+
+
+
+.xyz {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 10px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 0 10px red;
+  }
+
+  /* CSS for styling form elements */
+  .xyz {
+    display: grid;
+    gap: 10px;
+  }
+
+  .xyz {
+    font-weight: bold;
+  }
+
+  .xyz input[type="text"],
+  .xyz input[type="email"],
+  .xyz textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+
+  .xyz textarea {
+    height: 100px;
+  }
+
+  .xyz input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+
+  .xyz input[type="submit"]:hover {
+    background-color: #45a049;
+  }
+
+
+
+#a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: xx-large;
+}
+#b{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-size: xx-large;
+}
+#num1{
+font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: x-large;
+}
+#num2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: x-large;
+    }
+button {
+    background-color: #ea4c81;
+    border-radius: 48px;
+    border: block style 200px;;
+    box-sizing: border-box;
+    color: aqua;
+    cursor: pointer;
+    display: inline-block;
+    font-family: "Haas Grot Text R Web", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    height: 40px;
+    line-height: 20px;
+    list-style: lower-greek;
+    margin: 10px;
+    outline: 10px;
+    padding: 10px 16px;
+    position: relative;
+    text-align: right;
+    transition: color 100ms;
+    vertical-align: baseline;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+  }
+  button:hover
+   {
+    background-color:#f08282;
+  color: blue;
+}
+#result{font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large; 
+}
+ 

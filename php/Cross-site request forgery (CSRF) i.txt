@@ -1,0 +1,1 @@
+Cross-site request forgery (CSRF) is a web security vulnerability that tricks a web browser into performing an unwanted action. CSRF is also known as XSRF, Sea Surf, or Session Riding

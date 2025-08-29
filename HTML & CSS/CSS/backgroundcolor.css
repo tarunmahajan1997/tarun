@@ -1,0 +1,18 @@
+body {
+    background-color:pink;
+  }
+  
+  h1 {
+    color: green;
+    text-align: left;
+  }
+  h2 {
+    color:yellowgreen
+    text-align left;
+
+  }
+  
+  p {
+    font-family: orange;
+    font-size: 60px;
+  }
